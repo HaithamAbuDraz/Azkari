@@ -56,6 +56,7 @@ import { PrayerProvider, usePrayerContext } from './context/PrayerContext';
 import AdhanPermissionBanner from './components/common/AdhanPermissionBanner';
 import LocationOnboardingWelcome from './components/common/LocationOnboardingWelcome';
 import AdhanBanner from './features/prayers/components/AdhanBanner';
+import AdhanDebugTester from './components/common/AdhanDebugTester';
 
 function GlobalAdhanBanner({ onSelectTab }) {
   const {
@@ -204,6 +205,7 @@ export default function App() {
             favoritesCount={favoritesCount}
           />
           <AdhanPermissionBanner />
+          <AdhanDebugTester />
           <div className='relative flex-1 w-full flex flex-col'>
             <AnimatePresence initial={false}>
               {showSharedHero && (
